@@ -1,1 +1,71 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F9E99B"><title>Techmas Day 7 | Life by Gelique Academy</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header><section class="hero resource-hero"><span class="eyebrow">TECHMAS · DECEMBER 2026</span><h1>Day 07<span>.</span></h1><p>25 days. A more tech-ready you.</p></section><main class="resource-page"><section id="detail" class="panel" tabindex="-1" hidden></section></main><footer>See you in tech! ☁ · Life by Gelique Academy</footer><script src="resources.js"></script><script src="releases.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9E99B">
+<meta name="description" content="A free worksheet to help you explain your tech project to anyone, in about 60 seconds.">
+<meta property="og:title" content="Explain your tech project">
+<meta property="og:description" content="A free worksheet to help you explain your tech project to anyone, in about 60 seconds.">
+<title>Explain your tech project | Life by Gelique Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.tool{max-width:760px;margin:auto;padding:24px 16px 40px}.tool-hero h1{font-size:clamp(36px,8vw,60px);line-height:1.05;letter-spacing:-.04em;max-width:14ch;margin:16px auto}.tool-hero p{max-width:44ch;margin:0 auto}.tool h2{margin:0 0 8px;font-size:clamp(22px,5vw,28px)}.tool h3{margin:20px 0 6px;font-size:18px}.tool label.f{display:block;font-weight:650;margin:18px 0 4px}.hint{font-size:14px;color:#5c6075;margin:0 0 6px}.tool input:not([type=checkbox]),.tool textarea,.tool select{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid #a8a9bb;border-radius:10px;background:#fff;color:inherit}.tool textarea{resize:vertical;min-height:84px}.tool textarea:focus-visible{outline:3px solid #646cb9;outline-offset:2px}.tool button{min-height:44px}.tool button.primary{border-radius:12px;border:0;background:var(--ink);color:#fff}.out{background:#fff5c5;border-radius:14px;padding:18px;margin:14px 0;overflow-wrap:anywhere}.out p{margin:0}.box{background:#eef0ff;border-radius:14px;padding:14px 16px;margin:12px 0}.box p{margin:4px 0}.tool details{background:#eef0ff;border-radius:14px;padding:12px 16px;margin:16px 0}.tool summary{cursor:pointer;font-weight:650;min-height:28px}.tool .task{cursor:pointer}.say{min-height:24px;font-size:14px;color:#3d4270;margin:10px 0 0}[hidden]{display:none!important}.clock{font-size:56px;font-weight:850;letter-spacing:-2px;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
+@media print{header,.actions,.noprint,.tool button,.say,footer{display:none!important}.panel{border:0;padding:0;break-inside:avoid-page}.tool-hero{padding:0;background:none}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header>
+<section class="hero tool-hero"><span class="eyebrow">TECHMAS · FREE WORKSHEET</span><h1>Explain your project so anyone gets it.</h1><p>Three questions, one 60-second pitch, and a timer to practice with.</p></section>
+<main class="tool">
+<section class="panel"><h2>1. Answer three questions</h2><p>Pick one project you've built: a thesis, a school project or something personal. Use plain words, as if you're texting a friend.</p>
+<label class="f" for="project">My project</label><input id="project" data-k placeholder="Example: a camera checkout app for our org">
+<label class="f" for="problem">What problem does it solve?</label><p class="hint">Who had the problem? What was slow, confusing or annoying before?</p><textarea id="problem" data-k rows="3"></textarea>
+<label class="f" for="how">How does your solution work?</label><p class="hint">What does the person do first, next and last? Skip the tool names for now.</p><textarea id="how" data-k rows="3"></textarea>
+<label class="f" for="why">Why should someone care?</label><p class="hint">What is easier, faster or clearer now? What can you show as proof?</p><textarea id="why" data-k rows="3"></textarea>
+<details><summary>See a fictional example</summary><p><strong>Before:</strong> “I built a canvas app with a relational data source and an approval workflow.”</p><p><strong>After:</strong> “Our org lends out cameras, but requests got lost in the group chat. Now you choose a camera and a date, an officer approves it, and everyone can see it's taken. Officers have one list to check instead of scrolling through messages.”</p></details></section>
+<section class="panel"><h2>2. Swap the jargon</h2><p>This checks your answers for common technical words and suggests simpler ones.</p><div id="jargon" aria-live="polite"></div></section>
+<section class="panel"><h2>3. Build your 60-second version</h2><p>Finish each line. Your pitch comes together below.</p>
+<label class="f" for="who">Who had the problem?</label><input id="who" data-k placeholder="officers in our student org">
+<label class="f" for="trouble">They had trouble with…</label><input id="trouble" data-k placeholder="tracking who borrowed each camera">
+<label class="f" for="made">I made…</label><input id="made" data-k placeholder="a simple checkout app">
+<label class="f" for="lets">It lets them…</label><input id="lets" data-k placeholder="approve requests and see what's available">
+<label class="f" for="changed">What's better now?</label><input id="changed" data-k placeholder="there's one list to check, so there are no double bookings">
+<label class="f" for="part">My part was…</label><input id="part" data-k placeholder="planning the screens and testing it with two officers">
+<div class="out" id="pitch"></div><p class="hint" id="length"></p><button type="button" class="primary" id="copyPitch">Copy my pitch</button><p class="say" id="pitchSay" role="status"></p></section>
+<section class="panel noprint"><h2>4. Say it out loud</h2><p>Press start and explain your project without reading it word for word.</p><div class="clock" id="clock" aria-hidden="true">0:00</div><progress id="time" max="60" value="0" aria-label="Practice time out of 60 seconds"></progress><div class="actions"><button type="button" class="primary" id="timer">Start</button></div><p class="say" id="timerSay" role="status"></p></section>
+<section class="panel"><h2>5. Try it on a real person</h2><div id="checks"></div><label class="f" for="confused">What confused them, and how will you say it next time?</label><textarea id="confused" data-k rows="3"></textarea></section>
+<section class="panel"><h2>Keep your answers</h2><p class="hint">Your answers stay in this browser. Nothing you type is sent to me or anyone else.</p><div class="actions"><button type="button" class="primary" id="copyAll">Copy my worksheet</button><button type="button" id="saveAll">Save as text</button><button type="button" id="print">Print</button><button type="button" id="complete">Mark as complete</button><button type="button" id="reset">Clear answers</button></div><p class="say" id="allSay" role="status"></p></section>
+</main>
+<footer>Made with love by Gelique ☁<br><a href="https://www.instagram.com/lifebygelique/">@lifebygelique</a><p class="note">Independent educational resource. Not affiliated with any employer, and not a guarantee of a job or interview.</p></footer>
+<script>
+'use strict';
+const KEY='gelique-techmas-communicate';
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+async function copyText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){const t=document.createElement('textarea');t.value=s;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok}}
+function saveFile(name,s){const u=URL.createObjectURL(new Blob([s],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function checklist(items){items.forEach((t,i)=>{const l=el('label','','task'),c=el('input');c.type='checkbox';c.checked=!!data.checks[i];c.onchange=()=>{data.checks[i]=c.checked;store()};l.append(c,el('span',t));$('checks').append(l)})}
+// Shares "completed" days with the Techmas calendar on this browser.
+function completeButton(day){const K='gelique-techmas-2026',b=$('complete');const read=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}};const show=()=>{b.textContent=(read().done||[]).includes(day)?'✓ Completed (undo)':'Mark as complete'};b.onclick=()=>{const s=read(),d=s.done||[];s.done=d.includes(day)?d.filter(x=>x!==day):[...d,day];try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}show()};show()}
+function wireOutput(name,text){$('copyAll').onclick=async()=>{$('allSay').textContent=await copyText(text())?'Copied. Paste it into your notes app.':'Copying is blocked here. Try Save as text.'};$('saveAll').onclick=()=>{saveFile(name,text());$('allSay').textContent='Saved. If nothing downloaded, open this page in Safari or Chrome.'};$('print').onclick=()=>window.print();$('reset').onclick=()=>{if(confirm('Clear all your answers on this page?')){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}}
+const data={checks:{},...load()};
+const WORDS={'canvas app':'an app','relational':'connected lists','database':'an organized list the app can search','data source':'where the information is kept','backend':'the part users don\'t see','back end':'the part users don\'t see','frontend':'the screens people use','front end':'the screens people use','api':'a way for two apps to talk to each other','automation':'a step that happens by itself','automated':'happens by itself','workflow':'the steps from start to finish','algorithm':'a set of rules it follows','machine learning':'a program that learns from examples','deploy':'make it available to use','deployed':'made it available to use','deployment':'making it available to use','cloud':'computers you reach through the internet','integration':'connecting two tools','integrated':'connected','query':'a question you ask your data','sql':'a language for asking questions about data','framework':'a ready-made starting point','repository':'a folder that keeps every version','authentication':'checking who is signing in','dataset':'a collection of information','scalable':'still works when more people use it','optimize':'make it faster or easier','optimized':'made it faster or easier','ui':'the screens people use','ux':'how it feels to use','stakeholders':'the people affected','leverage':'use','functionality':'what it can do'};
+function jargon(){const text=[...document.querySelectorAll('[data-k]')].filter(n=>n.id!=='confused').map(n=>n.value).join(' \n ').toLowerCase();const box=$('jargon');box.replaceChildren();const hits=Object.keys(WORDS).filter(w=>new RegExp('(^|[^a-z])'+w+'s?([^a-z]|$)').test(text));if(!text.trim()){box.append(el('p','Answer the questions first, then check back here.','hint'));return}if(!hits.length){box.append(el('p','No common jargon found. Still ask a friend outside tech, because this only knows a short list of words.','box'));return}for(const w of hits){const p=el('p','','box');p.append(el('strong',w),document.createTextNode(' → try “'+WORDS[w]+'”'));box.append(p)}}
+const v=id=>$(id).value.trim().replace(/[.]+$/,'');const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const BLANK='______';
+function pitch(){return `${cap(v('who'))||BLANK} had trouble with ${v('trouble')||BLANK}. I made ${v('made')||BLANK}, which lets them ${v('lets')||BLANK}. Now ${v('changed')||BLANK}. My part was ${v('part')||BLANK}.`}
+function update(){jargon();const p=pitch();$('pitch').textContent=p;const n=p.split(/\s+/).length,s=Math.round(n/2.4),empty=p.includes(BLANK);$('length').textContent=empty?'Fill in the blanks to finish your pitch.':`About ${s} seconds at a relaxed pace. ${s>60?'Try trimming one detail.':'You have room to add a short example.'}`}
+document.querySelectorAll('[data-k]').forEach(n=>{n.value=data[n.id]||'';n.addEventListener('input',()=>{data[n.id]=n.value;store();update()})});
+$('copyPitch').onclick=async()=>{$('pitchSay').textContent=await copyText(pitch())?'Copied!':'Copying is blocked here. Press and hold the text to select it.'};
+let tick=null,start=0;const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+$('timer').onclick=()=>{if(tick){clearInterval(tick);tick=null;const s=Math.round((Date.now()-start)/1000);$('timer').textContent='Try again';$('timerSay').textContent=s<20?`${s} seconds. Add who it helps and what changed.`:s<=70?`${s} seconds. That's a good length!`:`${s} seconds. Which detail could you save for a follow-up question?`;return}start=Date.now();$('timer').textContent='Stop';$('timerSay').textContent='Go! Start with the problem.';$('clock').textContent='0:00';$('time').value=0;tick=setInterval(()=>{const s=Math.floor((Date.now()-start)/1000);$('clock').textContent=fmt(s);$('time').value=Math.min(60,s)},250)};
+const CHECKS=['I explained it to someone with no tech background','I asked, “What does my project do?” and they could tell me','I rewrote the part that confused them','I can explain one decision I made and why','Everything I said is true, with no confidential details'];checklist(CHECKS);
+completeButton(7);
+wireOutput('my-project-pitch.txt',()=>['MY PROJECT PITCH','','Project: '+v('project'),'','What problem does it solve?',$('problem').value,'','How does it work?',$('how').value,'','Why should someone care?',$('why').value,'','MY 60-SECOND VERSION',pitch(),'','What I will change',$('confused').value,'','Free worksheet by @lifebygelique'].join('\n'));
+update();
+</script>
+</body>
+</html>
