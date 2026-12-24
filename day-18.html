@@ -1,1 +1,72 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F9E99B"><title>Techmas Day 18 | Life by Gelique Academy</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header><section class="hero resource-hero"><span class="eyebrow">TECHMAS · DECEMBER 2026</span><h1>Day 18<span>.</span></h1><p>25 days. A more tech-ready you.</p></section><main class="resource-page"><section id="detail" class="panel" tabindex="-1" hidden></section></main><footer>See you in tech! ☁ · Life by Gelique Academy</footer><script src="resources.js"></script><script src="releases.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9E99B">
+<meta name="description" content="Free networking message templates for career shifters who don&#x27;t know anyone in tech yet.">
+<meta property="og:title" content="Networking when you know nobody in tech">
+<meta property="og:description" content="Free networking message templates for career shifters who don&#x27;t know anyone in tech yet.">
+<title>Networking when you know nobody in tech | Life by Gelique Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.tool{max-width:760px;margin:auto;padding:24px 16px 40px}.tool-hero h1{font-size:clamp(36px,8vw,60px);line-height:1.05;letter-spacing:-.04em;max-width:14ch;margin:16px auto}.tool-hero p{max-width:44ch;margin:0 auto}.tool h2{margin:0 0 8px;font-size:clamp(22px,5vw,28px)}.tool h3{margin:20px 0 6px;font-size:18px}.tool label.f{display:block;font-weight:650;margin:18px 0 4px}.hint{font-size:14px;color:#5c6075;margin:0 0 6px}.tool input:not([type=checkbox]),.tool textarea,.tool select{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid #a8a9bb;border-radius:10px;background:#fff;color:inherit}.tool textarea{resize:vertical;min-height:84px}.tool textarea:focus-visible{outline:3px solid #646cb9;outline-offset:2px}.tool button{min-height:44px}.tool button.primary{border-radius:12px;border:0;background:var(--ink);color:#fff}.out{background:#fff5c5;border-radius:14px;padding:18px;margin:14px 0;overflow-wrap:anywhere}.out p{margin:0}.box{background:#eef0ff;border-radius:14px;padding:14px 16px;margin:12px 0}.box p{margin:4px 0}.tool details{background:#eef0ff;border-radius:14px;padding:12px 16px;margin:16px 0}.tool summary{cursor:pointer;font-weight:650;min-height:28px}.tool .task{cursor:pointer}.say{min-height:24px;font-size:14px;color:#3d4270;margin:10px 0 0}[hidden]{display:none!important}.clock{font-size:56px;font-weight:850;letter-spacing:-2px;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
+@media print{header,.actions,.noprint,.tool button,.say,footer{display:none!important}.panel{border:0;padding:0;break-inside:avoid-page}.tool-hero{padding:0;background:none}}
+</style>
+
+</head>
+<body>
+<header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header>
+<section class="hero tool-hero"><span class="eyebrow">TECHMAS · FREE TEMPLATES</span><h1>Network when you know nobody.</h1><p>No referral, no connections. Start solo: one person, one post, one good question.</p></section>
+<main class="tool">
+<section class="panel"><h2>1. Find one person</h2><p>Look for someone whose path you'd actually like, then read what they post before you message them. Good places to look:</p>
+<div class="box"><p>• LinkedIn: search the role you want plus "Philippines", then open the profiles of people who post regularly</p><p>• Alumni from your school or org who moved into tech</p><p>• Speakers at free webinars or community meetups</p></div>
+<label class="f" for="name">Their first name</label><input id="name" data-k placeholder="Example: Ana">
+<label class="f" for="role">Their role</label><input id="role" data-k placeholder="business analyst">
+<label class="f" for="post">What did they share that helped you?</label><p class="hint">Be specific. One post, talk or comment is enough.</p><input id="post" data-k placeholder="your post about business analysis">
+<label class="f" for="learned">What did you learn from it?</label><input id="learned" data-k placeholder="what a BA actually does day to day"></section>
+<section class="panel"><h2>2. Ask one small question</h2><p>Pick one, or write your own. A question they can answer in two minutes gets more replies than "Can you refer me?"</p>
+<label class="f" for="q">My question</label><select id="q" data-k><option value="What's one skill you'd tell a beginner to practice?">What's one skill you'd tell a beginner to practice?</option><option value="What's one beginner project you'd recommend?">What's one beginner project you'd recommend?</option><option value="What do you wish you knew in your first year as a ROLE?">What do you wish you knew in your first year?</option><option value="Is there one free resource that helped you most when you started?">Is there one free resource that helped you most?</option><option value="custom">I'll write my own</option></select>
+<div id="customWrap" hidden><label class="f" for="qc">My own question</label><input id="qc" data-k placeholder="Keep it to one question"></div>
+<h3>Your message</h3><div class="out" id="msg"></div><p class="hint" id="len"></p><button type="button" class="primary" id="copyMsg">Copy my message</button><p class="say" id="msgSay" role="status"></p></section>
+<section class="panel"><h2>3. More templates</h2>
+<details><summary>After a webinar or event</summary><p>"Hi [name]! I attended your session on [topic] and the part about [specific point] really stuck with me. I'm shifting into tech from [your background]. If you have a minute, what's one thing you'd practice first if you were starting today? Thank you!"</p></details>
+<details><summary>Alumni from your school</summary><p>"Hi [name]! I'm also from [school/org], and I saw you moved into [role]. I'm exploring the same path. What's one skill or project that helped you most when you started? No pressure if you're busy!"</p></details>
+<details><summary>When they reply: say thank you</summary><p>"Thank you so much, [name]! I'll try [their tip] this week. I really appreciate you taking the time."</p></details>
+<details><summary>Two weeks later: share what you did</summary><p>"Hi [name]! Quick update: I tried your tip and [what you did or made]. Thanks again for pointing me there."</p><p class="hint">This is the message that turns a stranger into a connection.</p></details>
+<div class="box"><p><strong>Don't</strong> ask for a referral in your first message.</p><p><strong>Don't</strong> send the exact same message to 50 people.</p><p><strong>Do</strong> keep it under 80 words, and give them space if they don't reply.</p></div></section>
+<section class="panel"><h2>4. One message a week</h2><p>That's your single rider line. Tick a week when you send one.</p><div id="checks"></div><label class="f" for="notes">Who did you message, and what did you learn?</label><textarea id="notes" data-k rows="3"></textarea></section>
+<section class="panel"><h2>Keep your answers</h2><p class="hint">Your answers stay in this browser. Nothing you type is sent to me or anyone else.</p><div class="actions"><button type="button" class="primary" id="copyAll">Copy my worksheet</button><button type="button" id="saveAll">Save as text</button><button type="button" id="print">Print</button><button type="button" id="complete">Mark as complete</button><button type="button" id="reset">Clear answers</button></div><p class="say" id="allSay" role="status"></p></section>
+</main>
+<footer>Made with love by Gelique ☁<br><a href="https://www.instagram.com/lifebygelique/">@lifebygelique</a><p class="note">Independent educational resource. Not affiliated with any employer, and not a guarantee of a job or interview.</p></footer>
+<script>
+'use strict';
+const KEY='gelique-techmas-network';
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+async function copyText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){const t=document.createElement('textarea');t.value=s;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok}}
+function saveFile(name,s){const u=URL.createObjectURL(new Blob([s],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function checklist(items){items.forEach((t,i)=>{const l=el('label','','task'),c=el('input');c.type='checkbox';c.checked=!!data.checks[i];c.onchange=()=>{data.checks[i]=c.checked;store()};l.append(c,el('span',t));$('checks').append(l)})}
+// Shares "completed" days with the Techmas calendar on this browser.
+function completeButton(day){const K='gelique-techmas-2026',b=$('complete');const read=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}};const show=()=>{b.textContent=(read().done||[]).includes(day)?'✓ Completed (undo)':'Mark as complete'};b.onclick=()=>{const s=read(),d=s.done||[];s.done=d.includes(day)?d.filter(x=>x!==day):[...d,day];try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}show()};show()}
+function wireOutput(name,text){$('copyAll').onclick=async()=>{$('allSay').textContent=await copyText(text())?'Copied. Paste it into your notes app.':'Copying is blocked here. Try Save as text.'};$('saveAll').onclick=()=>{saveFile(name,text());$('allSay').textContent='Saved. If nothing downloaded, open this page in Safari or Chrome.'};$('print').onclick=()=>window.print();$('reset').onclick=()=>{if(confirm('Clear all your answers on this page?')){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}}
+
+const data={checks:{},...load()};
+const v=id=>$(id).value.trim();
+const BLANK='______';
+function bindInputs(update){document.querySelectorAll('[data-k]').forEach(n=>{if(data[n.id]!==undefined)n.value=data[n.id];n.addEventListener('input',()=>{data[n.id]=n.value;store();update()});n.addEventListener('change',()=>{data[n.id]=n.value;store();update()})})}
+
+function q(){let s=$('q').value;if(s==='custom')s=v('qc')||BLANK;return s.replace('ROLE',v('role')||'role')}
+function msg(){return `Hi ${v('name')||BLANK}! ${(v('post')||BLANK).replace(/^./,c=>c.toUpperCase())} helped me understand ${v('learned')||BLANK}. I'm starting my career shift into tech, and I'd love to ask: ${q()} Thank you!`}
+function update(){$('customWrap').hidden=$('q').value!=='custom';const m=msg();$('msg').textContent=m;const n=m.split(/\s+/).length;$('len').textContent=m.includes(BLANK)?'Fill in the blanks to finish your message.':`${n} words. ${n>80?'Try trimming it a little.':'Nice and short.'}`}
+bindInputs(update);
+$('copyMsg').onclick=async()=>{$('msgSay').textContent=await copyText(msg())?'Copied! Read it once more before you send it.':'Copying is blocked here. Press and hold the text to select it.'};
+checklist(['Week 1: sent one message','Week 2: sent one message','Week 3: sent one message','Week 4: sent one message','I thanked everyone who replied']);
+completeButton(18);
+wireOutput('my-networking-message.txt',()=>['MY NETWORKING MESSAGE','',msg(),'','Notes',$('notes').value,'','Free templates by @lifebygelique'].join('\n'));
+update();
+</script>
+</body>
+</html>

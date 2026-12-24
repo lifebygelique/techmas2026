@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9E99B">
+<meta name="description" content="A free one-page project template plus five beginner project ideas for career shifters without a CS degree.">
+<meta property="og:title" content="The taste test: one-page project template">
+<meta property="og:description" content="A free one-page project template plus five beginner project ideas for career shifters without a CS degree.">
+<title>The taste test: one-page project template | Life by Gelique Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.tool{max-width:760px;margin:auto;padding:24px 16px 40px}.tool-hero h1{font-size:clamp(36px,8vw,60px);line-height:1.05;letter-spacing:-.04em;max-width:14ch;margin:16px auto}.tool-hero p{max-width:44ch;margin:0 auto}.tool h2{margin:0 0 8px;font-size:clamp(22px,5vw,28px)}.tool h3{margin:20px 0 6px;font-size:18px}.tool label.f{display:block;font-weight:650;margin:18px 0 4px}.hint{font-size:14px;color:#5c6075;margin:0 0 6px}.tool input:not([type=checkbox]),.tool textarea,.tool select{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid #a8a9bb;border-radius:10px;background:#fff;color:inherit}.tool textarea{resize:vertical;min-height:84px}.tool textarea:focus-visible{outline:3px solid #646cb9;outline-offset:2px}.tool button{min-height:44px}.tool button.primary{border-radius:12px;border:0;background:var(--ink);color:#fff}.out{background:#fff5c5;border-radius:14px;padding:18px;margin:14px 0;overflow-wrap:anywhere}.out p{margin:0}.box{background:#eef0ff;border-radius:14px;padding:14px 16px;margin:12px 0}.box p{margin:4px 0}.tool details{background:#eef0ff;border-radius:14px;padding:12px 16px;margin:16px 0}.tool summary{cursor:pointer;font-weight:650;min-height:28px}.tool .task{cursor:pointer}.say{min-height:24px;font-size:14px;color:#3d4270;margin:10px 0 0}[hidden]{display:none!important}.clock{font-size:56px;font-weight:850;letter-spacing:-2px;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
+@media print{header,.actions,.noprint,.tool button,.say,footer{display:none!important}.panel{border:0;padding:0;break-inside:avoid-page}.tool-hero{padding:0;background:none}}
+</style>
+
+</head>
+<body>
+<header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header>
+<section class="hero tool-hero"><span class="eyebrow">TECHMAS · FREE TEMPLATE</span><h1>Give them something to taste.</h1><p>One page, three parts: the problem, what you made, and what got better. Plus five project ideas.</p></section>
+<main class="tool">
+<section class="panel"><h2>1. The problem</h2><p>Pick a small problem you know really well. Use made-up data, never your company's or a client's.</p>
+<label class="f" for="who">Who had the problem?</label><input id="who" data-k placeholder="my tita's online shop">
+<label class="f" for="task">They were losing time on…</label><input id="task" data-k placeholder="matching chat orders to payments">
+<label class="f" for="why">Because…</label><input id="why" data-k placeholder="orders came in through three different apps"></section>
+<section class="panel"><h2>2. What you made</h2>
+<label class="f" for="made">I built a…</label><input id="made" data-k placeholder="one-sheet order tracker">
+<label class="f" for="tool">Using…</label><input id="tool" data-k placeholder="Excel, with a status dropdown and an unpaid filter">
+<p class="hint">Add one screenshot or a link they can open. A spreadsheet or a simple app is enough.</p></section>
+<section class="panel"><h2>3. What got better</h2><p>Only write results you actually tested.</p>
+<label class="f" for="before">It used to take…</label><input id="before" data-k placeholder="about 40 minutes for 30 sample orders">
+<label class="f" for="after">In my test, it took…</label><input id="after" data-k placeholder="10 minutes">
+<h3>Your one page</h3><div class="out" id="onepage"></div><button type="button" class="primary" id="copyPage">Copy my one page</button><p class="say" id="pageSay" role="status"></p></section>
+<section class="panel"><h2>Five project ideas</h2>
+<div class="box"><p><strong>1. Order tracker for a small online shop.</strong> Orders, payment status, delivery date, one filter for "not yet paid."</p></div>
+<div class="box"><p><strong>2. Expense tracker for a barkada trip.</strong> Who paid, who owes, and a total that updates by itself.</p></div>
+<div class="box"><p><strong>3. Leave or shift request form for a small team.</strong> Requests land in one list instead of a group chat.</p></div>
+<div class="box"><p><strong>4. Simple FAQ chatbot for a café.</strong> Opening hours, menu, prices, and "do you have oat milk?"</p></div>
+<div class="box"><p><strong>5. Attendance or sign-up tracker for a school org.</strong> One sign-up form, one list, a count per event.</p></div></section>
+<section class="panel"><h2>Where to put it</h2><div id="checks"></div><p class="hint">Some roles still require a specific degree, so always read the job post first.</p></section>
+<section class="panel"><h2>Keep your answers</h2><p class="hint">Your answers stay in this browser. Nothing you type is sent to me or anyone else.</p><div class="actions"><button type="button" class="primary" id="copyAll">Copy my worksheet</button><button type="button" id="saveAll">Save as text</button><button type="button" id="print">Print</button><button type="button" id="complete">Mark as complete</button><button type="button" id="reset">Clear answers</button></div><p class="say" id="allSay" role="status"></p></section>
+</main>
+<footer>Made with love by Gelique ☁<br><a href="https://www.instagram.com/lifebygelique/">@lifebygelique</a><p class="note">Independent educational resource. Not affiliated with any employer, and not a guarantee of a job or interview.</p></footer>
+<script>
+'use strict';
+const KEY='gelique-techmas-taste'; const day=0;
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+async function copyText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){const t=document.createElement('textarea');t.value=s;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok}}
+function saveFile(name,s){const u=URL.createObjectURL(new Blob([s],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function checklist(items){items.forEach((t,i)=>{const l=el('label','','task'),c=el('input');c.type='checkbox';c.checked=!!data.checks[i];c.onchange=()=>{data.checks[i]=c.checked;store()};l.append(c,el('span',t));$('checks').append(l)})}
+// Shares "completed" days with the Techmas calendar on this browser.
+function completeButton(day){const K='gelique-techmas-2026',b=$('complete');const read=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}};const show=()=>{b.textContent=(read().done||[]).includes(day)?'✓ Completed (undo)':'Mark as complete'};b.onclick=()=>{const s=read(),d=s.done||[];s.done=d.includes(day)?d.filter(x=>x!==day):[...d,day];try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}show()};show()}
+function wireOutput(name,text){$('copyAll').onclick=async()=>{$('allSay').textContent=await copyText(text())?'Copied. Paste it into your notes app.':'Copying is blocked here. Try Save as text.'};$('saveAll').onclick=()=>{saveFile(name,text());$('allSay').textContent='Saved. If nothing downloaded, open this page in Safari or Chrome.'};$('print').onclick=()=>window.print();$('reset').onclick=()=>{if(confirm('Clear all your answers on this page?')){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}}
+
+const data={checks:{},...load()};
+const v=id=>$(id).value.trim();
+const BLANK='______';
+function bindInputs(update){document.querySelectorAll('[data-k]').forEach(n=>{if(data[n.id]!==undefined)n.value=data[n.id];n.addEventListener('input',()=>{data[n.id]=n.value;store();update()});n.addEventListener('change',()=>{data[n.id]=n.value;store();update()})})}
+
+const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
+function onepage(){return `THE PROBLEM\n${cap(v('who'))||BLANK} was losing time on ${v('task')||BLANK} because ${v('why')||BLANK}.\n\nWHAT I MADE\nI built a ${v('made')||BLANK} using ${v('tool')||BLANK}. [screenshot or link]\n\nWHAT GOT BETTER\nIt used to take ${v('before')||BLANK}. In my test, it took ${v('after')||BLANK}. (Made-up data.)`}
+function update(){$('onepage').textContent=onepage();$('onepage').style.whiteSpace='pre-line'}
+bindInputs(update);
+$('copyPage').onclick=async()=>{$('pageSay').textContent=await copyText(onepage())?'Copied! Paste it into a doc or the first slide of a deck.':'Copying is blocked here. Press and hold the text to select it.'};
+checklist(['Added a "Projects" section to my resume with the link','Added it to my LinkedIn Featured section','Labeled the data as made up','Only wrote results I actually tested']);
+$('complete').remove();
+wireOutput('my-taste-test-project.txt',()=>[onepage(),'','Free template by @lifebygelique'].join('\n'));
+update();
+</script>
+</body>
+</html>
