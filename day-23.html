@@ -1,1 +1,80 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F9E99B"><title>Techmas Day 23 | Life by Gelique Academy</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header><section class="hero resource-hero"><span class="eyebrow">TECHMAS · DECEMBER 2026</span><h1>Day 23<span>.</span></h1><p>25 days. A more tech-ready you.</p></section><main class="resource-page"><section id="detail" class="panel" tabindex="-1" hidden></section></main><footer>See you in tech! ☁ · Life by Gelique Academy</footer><script src="resources.js"></script><script src="releases.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F9E99B">
+<meta name="description" content="A free cert decision guide: three questions to ask before you book your next certification exam.">
+<meta property="og:title" content="Pick your next cert on purpose">
+<meta property="og:description" content="A free cert decision guide: three questions to ask before you book your next certification exam.">
+<title>Pick your next cert on purpose | Life by Gelique Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.tool{max-width:760px;margin:auto;padding:24px 16px 40px}.tool-hero h1{font-size:clamp(36px,8vw,60px);line-height:1.05;letter-spacing:-.04em;max-width:14ch;margin:16px auto}.tool-hero p{max-width:44ch;margin:0 auto}.tool h2{margin:0 0 8px;font-size:clamp(22px,5vw,28px)}.tool h3{margin:20px 0 6px;font-size:18px}.tool label.f{display:block;font-weight:650;margin:18px 0 4px}.hint{font-size:14px;color:#5c6075;margin:0 0 6px}.tool input:not([type=checkbox]),.tool textarea,.tool select{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid #a8a9bb;border-radius:10px;background:#fff;color:inherit}.tool textarea{resize:vertical;min-height:84px}.tool textarea:focus-visible{outline:3px solid #646cb9;outline-offset:2px}.tool button{min-height:44px}.tool button.primary{border-radius:12px;border:0;background:var(--ink);color:#fff}.out{background:#fff5c5;border-radius:14px;padding:18px;margin:14px 0;overflow-wrap:anywhere}.out p{margin:0}.box{background:#eef0ff;border-radius:14px;padding:14px 16px;margin:12px 0}.box p{margin:4px 0}.tool details{background:#eef0ff;border-radius:14px;padding:12px 16px;margin:16px 0}.tool summary{cursor:pointer;font-weight:650;min-height:28px}.tool .task{cursor:pointer}.say{min-height:24px;font-size:14px;color:#3d4270;margin:10px 0 0}[hidden]{display:none!important}.clock{font-size:56px;font-weight:850;letter-spacing:-2px;line-height:1.1;font-variant-numeric:tabular-nums;margin:10px 0}
+@media print{header,.actions,.noprint,.tool button,.say,footer{display:none!important}.panel{border:0;padding:0;break-inside:avoid-page}.tool-hero{padding:0;background:none}}
+</style>
+
+</head>
+<body>
+<header><a class="brand" href="./">life by gelique ☁<small>ACADEMY</small></a><a class="pill" href="./#calendar">← Calendar</a></header>
+<section class="hero tool-hero"><span class="eyebrow">TECHMAS · FREE GUIDE</span><h1>Build a team, not a pile of badges.</h1><p>Before you book your next exam, ask three questions. Three certs that connect beat ten that don't.</p></section>
+<main class="tool">
+<section class="panel"><h2>1. Name the role you want</h2><p>Your certs should point at one job, at least for now.</p>
+<label class="f" for="role">My target role</label><input id="role" data-k placeholder="junior data analyst">
+<p class="hint">Not sure yet? Read five job posts for a role and note which certs or skills show up more than once.</p></section>
+<section class="panel"><h2>2. Test the certs you're eyeing</h2><p>Add up to three you're thinking about. Tick a box only if it's honestly true.</p><div class="box"><label class="f" for="c1">Cert #1</label><input id="c1" data-k placeholder="Power Platform Fundamentals (PL-900)">
+<label class="task"><input type="checkbox" id="m1" data-c> <span>It matches the role I actually want</span></label>
+<label class="task"><input type="checkbox" id="b1" data-c> <span>I can show something I built with it</span></label>
+<label class="task"><input type="checkbox" id="g1" data-c> <span>It fills a gap in my team, not just another badge</span></label>
+<label class="f" for="p1">What I'd build with it</label><input id="p1" data-k placeholder="a dashboard of my barkada trip expenses (made-up data)">
+<p class="say" id="v1" role="status"></p></div><div class="box"><label class="f" for="c2">Cert #2</label><input id="c2" data-k placeholder="Power BI Data Analyst">
+<label class="task"><input type="checkbox" id="m2" data-c> <span>It matches the role I actually want</span></label>
+<label class="task"><input type="checkbox" id="b2" data-c> <span>I can show something I built with it</span></label>
+<label class="task"><input type="checkbox" id="g2" data-c> <span>It fills a gap in my team, not just another badge</span></label>
+<label class="f" for="p2">What I'd build with it</label><input id="p2" data-k placeholder="a dashboard of my barkada trip expenses (made-up data)">
+<p class="say" id="v2" role="status"></p></div><div class="box"><label class="f" for="c3">Cert #3</label><input id="c3" data-k placeholder="Azure Fundamentals">
+<label class="task"><input type="checkbox" id="m3" data-c> <span>It matches the role I actually want</span></label>
+<label class="task"><input type="checkbox" id="b3" data-c> <span>I can show something I built with it</span></label>
+<label class="task"><input type="checkbox" id="g3" data-c> <span>It fills a gap in my team, not just another badge</span></label>
+<label class="f" for="p3">What I'd build with it</label><input id="p3" data-k placeholder="a dashboard of my barkada trip expenses (made-up data)">
+<p class="say" id="v3" role="status"></p></div></section>
+<section class="panel"><h2>Your team</h2><div class="out" id="team"></div><button type="button" class="primary" id="copyTeam">Copy my decision</button><p class="say" id="teamSay" role="status"></p>
+<details><summary>How a team fits together</summary><p>Think one <strong>fundamentals</strong> cert to learn the language, then one <strong>role-based</strong> cert that matches the job, then a project that proves you can use both. One fundamentals cert + one role-based cert + a project usually says more than five fundamentals badges.</p></details></section>
+<section class="panel"><h2>Before you book</h2><div id="checks"></div>
+<p>Find the official study guide and exam details for any Microsoft certification on <a href="https://learn.microsoft.com/credentials/" target="_blank" rel="noopener noreferrer">Microsoft Learn Credentials ↗</a>. The learning modules are free, but most exams aren't, so check the current price and any student discounts on the exam page.</p></section>
+<section class="panel"><h2>Keep your answers</h2><p class="hint">Your answers stay in this browser. Nothing you type is sent to me or anyone else.</p><div class="actions"><button type="button" class="primary" id="copyAll">Copy my worksheet</button><button type="button" id="saveAll">Save as text</button><button type="button" id="print">Print</button><button type="button" id="complete">Mark as complete</button><button type="button" id="reset">Clear answers</button></div><p class="say" id="allSay" role="status"></p></section>
+</main>
+<footer>Made with love by Gelique ☁<br><a href="https://www.instagram.com/lifebygelique/">@lifebygelique</a><p class="note">Independent educational resource. Not affiliated with any employer, and not a guarantee of a job or interview.</p></footer>
+<script>
+'use strict';
+const KEY='gelique-techmas-certchoice';
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function store(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+async function copyText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){const t=document.createElement('textarea');t.value=s;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok}}
+function saveFile(name,s){const u=URL.createObjectURL(new Blob([s],{type:'text/plain'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function checklist(items){items.forEach((t,i)=>{const l=el('label','','task'),c=el('input');c.type='checkbox';c.checked=!!data.checks[i];c.onchange=()=>{data.checks[i]=c.checked;store()};l.append(c,el('span',t));$('checks').append(l)})}
+// Shares "completed" days with the Techmas calendar on this browser.
+function completeButton(day){const K='gelique-techmas-2026',b=$('complete');const read=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return{}}};const show=()=>{b.textContent=(read().done||[]).includes(day)?'✓ Completed (undo)':'Mark as complete'};b.onclick=()=>{const s=read(),d=s.done||[];s.done=d.includes(day)?d.filter(x=>x!==day):[...d,day];try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}show()};show()}
+function wireOutput(name,text){$('copyAll').onclick=async()=>{$('allSay').textContent=await copyText(text())?'Copied. Paste it into your notes app.':'Copying is blocked here. Try Save as text.'};$('saveAll').onclick=()=>{saveFile(name,text());$('allSay').textContent='Saved. If nothing downloaded, open this page in Safari or Chrome.'};$('print').onclick=()=>window.print();$('reset').onclick=()=>{if(confirm('Clear all your answers on this page?')){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}}}
+
+const data={checks:{},...load()};
+const v=id=>$(id).value.trim();
+const BLANK='______';
+function bindInputs(update){document.querySelectorAll('[data-k]').forEach(n=>{if(data[n.id]!==undefined)n.value=data[n.id];n.addEventListener('input',()=>{data[n.id]=n.value;store();update()});n.addEventListener('change',()=>{data[n.id]=n.value;store();update()})})}
+
+function score(k){return ['m','b','g'].filter(x=>$(x+k).checked).length}
+function verdict(k){const n=v('c'+k);if(!n)return '';const s=score(k);return s===3?`${n}: yes, this one's on your team.`:s===2?`${n}: maybe. Fix the missing box first.`:`${n}: skip for now. It's just another badge.`}
+function team(){const keep=[1,2,3].filter(k=>v('c'+k)&&score(k)===3).map(k=>`${v('c'+k)}${v('p'+k)?' (I\'ll build '+v('p'+k)+')':''}`);const role=v('role')||BLANK;if(!keep.length)return `My target role: ${role}.\nNone of my certs pass all three questions yet. Pick one that matches the role and plan one thing to build with it.`;return `My target role: ${role}.\nMy team: ${keep.join(' + ')}.\nEverything else waits until these are done.`}
+function update(){[1,2,3].forEach(k=>{$('v'+k).textContent=verdict(k)});$('team').textContent=team();$('team').style.whiteSpace='pre-line'}
+document.querySelectorAll('[data-c]').forEach(c=>{c.checked=!!data[c.id];c.onchange=()=>{data[c.id]=c.checked;store();update()}});
+bindInputs(update);
+$('copyTeam').onclick=async()=>{$('teamSay').textContent=await copyText(team())?'Copied! Keep it where you\'ll see it before you book.':'Copying is blocked here. Press and hold the text to select it.'};
+checklist(['I read the official study guide for my next cert','I checked the current exam price and any discounts','I picked one thing to build while I study','I set a study date, not just an exam date']);
+completeButton(23);
+wireOutput('my-cert-decision.txt',()=>['MY CERT DECISION','',team(),'',[1,2,3].map(verdict).filter(Boolean).join('\n'),'','Free guide by @lifebygelique'].join('\n'));
+update();
+</script>
+</body>
+</html>
